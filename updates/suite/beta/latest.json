@@ -1,0 +1,40 @@
+{
+  "channel": "beta",
+  "manifest_version": 1,
+  "packages": {
+    "HardwareCheck": {
+      "app": "HardwareCheck",
+      "download_url": "https://raw.githubusercontent.com/asphirien-jpg/modelfinder-db/main/updates/suite/v5.9.0/HardwareCheck_Suite_v5.9.0.zip",
+      "filename": "HardwareCheck_Suite_v5.9.0.zip",
+      "manifest_version": 1,
+      "notes": "Magic Image, HardwareCheck und CompactCheck werden gemeinsam auf v5.9.0 aktualisiert.",
+      "package_type": "program-update",
+      "release_scope": "full-suite-v1",
+      "repo_path": "updates/suite/v5.9.0/HardwareCheck_Suite_v5.9.0.zip",
+      "sha256": "68bd6445191902586a9797d7247ff9cdc1d68b990f61024cc408bcfed5e10eee",
+      "size_bytes": 390517,
+      "suite_sha256": "d83ffede7f7a4794199acf41c0f4310c38276a91d5ba11860c7d4b1801850be9",
+      "suite_version": "v5.9.0",
+      "version": "v5.9.0"
+    },
+    "magic-image-solo": {
+      "app": "magic-image-solo",
+      "download_url": "https://raw.githubusercontent.com/asphirien-jpg/modelfinder-db/main/updates/suite/v5.9.0/MagicImageSolo_Suite_v5.9.0.zip",
+      "filename": "MagicImageSolo_Suite_v5.9.0.zip",
+      "manifest_version": 1,
+      "notes": "Magic Image, HardwareCheck und CompactCheck werden gemeinsam auf v5.9.0 aktualisiert.",
+      "package_type": "program-update",
+      "release_scope": "full-suite-v1",
+      "repo_path": "updates/suite/v5.9.0/MagicImageSolo_Suite_v5.9.0.zip",
+      "sha256": "f9b80fd0550f31d90bc7fd3c8f2c73fcad392ed7abdfdcb0eafceb587c08b8b6",
+      "size_bytes": 390511,
+      "suite_sha256": "d83ffede7f7a4794199acf41c0f4310c38276a91d5ba11860c7d4b1801850be9",
+      "suite_version": "v5.9.0",
+      "version": "v5.9.0"
+    }
+  },
+  "release_scope": "full-suite-v1",
+  "suite_sha256": "d83ffede7f7a4794199acf41c0f4310c38276a91d5ba11860c7d4b1801850be9",
+  "suite_version": "v5.9.0",
+  "version": "v5.9.0"
+}

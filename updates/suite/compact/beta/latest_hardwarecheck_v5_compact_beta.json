@@ -1,13 +1,15 @@
 {
-  "manifest_version": 1,
   "app": "HardwareCheck",
-  "version": "v5.7.1",
-  "suite_version": "v5.7.1",
+  "download_url": "https://raw.githubusercontent.com/asphirien-jpg/modelfinder-db/main/updates/suite/v5.9.0/HardwareCheck_Suite_v5.9.0.zip",
+  "filename": "HardwareCheck_Suite_v5.9.0.zip",
+  "manifest_version": 1,
+  "notes": "Magic Image, HardwareCheck und CompactCheck werden gemeinsam auf v5.9.0 aktualisiert.",
   "package_type": "program-update",
-  "download_url": "https://raw.githubusercontent.com/asphirien-jpg/modelfinder-db/main/updates/suite/v5.7.1/CompactCheck_Suite_v5.7.1.zip",
-  "repo_path": "updates/suite/v5.7.1/CompactCheck_Suite_v5.7.1.zip",
-  "filename": "CompactCheck_Suite_v5.7.1.zip",
-  "sha256": "9a0dd8ee2c6eb5d0af7d4e5b707795673e9e3728d9eae15545079541925e5427",
-  "size_bytes": 257359,
-  "notes": "v5.7.1 Beta für CompactCheck-Sticks: aktualisiert HardwareCheck und CompactCheck, enthält keine Magic-Image-Komponente."
+  "release_scope": "full-suite-v1",
+  "repo_path": "updates/suite/v5.9.0/HardwareCheck_Suite_v5.9.0.zip",
+  "sha256": "68bd6445191902586a9797d7247ff9cdc1d68b990f61024cc408bcfed5e10eee",
+  "size_bytes": 390517,
+  "suite_sha256": "d83ffede7f7a4794199acf41c0f4310c38276a91d5ba11860c7d4b1801850be9",
+  "suite_version": "v5.9.0",
+  "version": "v5.9.0"
 }
